@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Found Item</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Lost and Found Department</h1>
+
+    <hr>
+
+    <a href="index.html">Home</a> |
+    <a href="report-lost.html">Report Lost Item</a> |
+    <a href="report-found.html">Report Found Item</a>
+
+    <hr>
+
+    <h2>Report a Found Item</h2>
+
+    <p>Found something in college? Submit its details here.</p>
+
+    <form>
+
+        <h3>Finder's Details</h3>
+
+        Full Name:
+        <input type="text" name="name" required>
+        <br><br>
+
+        Roll Number:
+        <input type="text" name="rollno">
+        <br><br>
+
+        Contact Number:
+        <input type="tel" name="phone" required>
+        <br><br>
+
+        <hr>
+
+        <h3>Found Item Details</h3>
+
+        Item Name:
+        <input type="text" name="item" required>
+        <br><br>
+
+        Category:
+        <select name="category">
+            <option>Select Category</option>
+            <option>Electronics</option>
+            <option>Books</option>
+            <option>Identity Card</option>
+            <option>Personal Belongings</option>
+            <option>Other</option>
+        </select>
+        <br><br>
+
+        Description:
+        <br>
+        <textarea name="description" rows="4" cols="40"></textarea>
+        <br><br>
+
+        Date Found:
+        <input type="date" name="date">
+        <br><br>
+
+        Location Found:
+        <input type="text" name="location">
+        <br><br>
+
+        <input type="submit" value="Submit Report">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+    <hr>
+
+    <p>Lost and Found Department | STC Project</p>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+
+/* Basic Website Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    margin: 0;
+    padding: 20px;
+    color: #333333;
+}
+
+/* Main Heading */
+
+h1 {
+    background-color: #12345a;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #dce9f7;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+a {
+    color: #12345a;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* Headings */
+
+h2 {
+    color: #12345a;
+}
+
+h3 {
+    color: #2563a6;
+}
+
+/* Paragraphs */
+
+p {
+    line-height: 1.6;
+}
+
+/* Forms */
+
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    max-width: 500px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #12345a;
+    color: white;
+    border: none;
+    cursor: pointer;
+    width: auto;
+    padding: 12px 20px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background-color: #12345a;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Mobile Screen */
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        width: 100%;
+    }
+}
